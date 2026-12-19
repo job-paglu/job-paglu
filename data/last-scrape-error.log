@@ -5,7 +5,7 @@
 [scrape] Fetching public page: https://linktr.ee/karrarhussainjobs
 [scrape] Direct fetch attempt 1: HTTP 406. Body: ""
 [scrape] Direct fetch failed; using r.jina.ai reader-proxy...
-[scrape] r.jina.ai OK (attempt 1, 19418 chars).
+[scrape] r.jina.ai OK (attempt 1, 19387 chars).
 [scrape] Detected repository context: owner=job-paglu repo=job-paglu
 [scrape] FAILED: Scrape produced zero links (likely a markup/schema change or a blocked request). Keeping previous data/profile.json untouched.
 [scrape] Previous data/profile.json (if any) was left unchanged.
